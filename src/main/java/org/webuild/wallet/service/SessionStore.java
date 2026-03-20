@@ -18,7 +18,12 @@ public class SessionStore {
     }
 
     public String getLogs(String sessionId) {
-        return String.join("\n", logsBySession.getOrDefault(sessionId, List.of("No logs for session " + sessionId)));
+        return String.join("\n",
+            logsBySession.getOrDefault(sessionId, List.of("No logs for session " + sessionId)));
+    }
+
+    public List<String> getLogEntries(String sessionId) {
+        return logsBySession.getOrDefault(sessionId,
+            List.of("[" + Instant.now() + "] No logs for session " + sessionId));
     }
 }
-
