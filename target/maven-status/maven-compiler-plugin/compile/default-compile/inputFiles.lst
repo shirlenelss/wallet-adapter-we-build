@@ -1,8 +1,14 @@
 /home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/WalletWeBuildApplication.java
+/home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/api/HandleRequest.java
+/home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/api/HandleResponse.java
 /home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/api/IssueRequest.java
 /home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/api/IssueResponse.java
 /home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/api/LogsResponse.java
+/home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/api/PollResponse.java
 /home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/api/SessionRequest.java
 /home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/api/StatusResponse.java
-/home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/controller/IssuerMockController.java
+/home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/api/VciOfferResponse.java
+/home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/api/VpRequestResponse.java
+/home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/api/WP4LogsResponse.java
+/home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/controller/WP4AdapterController.java
 /home/dev1/project/we-build/wallet-adapter-we-build/src/main/java/org/webuild/wallet/service/SessionStore.java

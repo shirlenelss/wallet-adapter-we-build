@@ -1,0 +1,15 @@
+org/webuild/wallet/api/StatusResponse.class
+org/webuild/wallet/controller/WP4AdapterController.class
+org/webuild/wallet/api/LogsResponse.class
+org/webuild/wallet/api/HandleResponse.class
+org/webuild/wallet/WalletWeBuildApplication.class
+org/webuild/wallet/service/SessionStore.class
+org/webuild/wallet/api/WP4LogsResponse.class
+org/webuild/wallet/api/HandleRequest.class
+org/webuild/wallet/api/VpRequestResponse.class
+org/webuild/wallet/api/IssueRequest.class
+org/webuild/wallet/api/PollResponse.class
+org/webuild/wallet/api/VciOfferResponse.class
+org/webuild/wallet/api/IssueResponse.class
+org/webuild/wallet/api/SessionRequest.class
+org/webuild/wallet/api/WP4LogsResponse$LogEntry.class
