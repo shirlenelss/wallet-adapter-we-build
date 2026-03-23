@@ -1,0 +1,71 @@
+# SPDX-FileCopyrightText: 2025 Digg - Agency for Digital Government
+#
+# SPDX-License-Identifier: EUPL-1.2
+
+## Build artifacts
+HELP.md
+/target/
+build/
+.gradle
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+## Compiled files
+*.class
+*.jar
+
+## IDE - Eclipse/STS
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+## IDE - IntelliJ
+*.iml
+.idea
+out
+*.iws
+*.ipr
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+## IDE - NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+## IDE - VS Code
+.vscode/
+
+## OS
+.DS_Store
+
+## Logs
+*.log
+logs/
+/traefik/logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+## Dependencies
+node_modules/
+.npm
+
+## Tools
+**/megalinter-reports/
+
+## Environment & Secrets
+.env
+wallet-cert.pem
